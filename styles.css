@@ -118,3 +118,44 @@ body.auth-page{background:#fff}body.auth-page header{border:0;justify-content:ce
  body:not(.auth-page) .btn.primary{min-width:175px}
  body:not(.auth-page) .btn.skip{min-width:100px}
 }
+
+/* Distinct, Zedoit-owned provider handoff window. Native modal provides focus trapping. */
+body.social-auth-open{overflow:hidden}
+.social-signin-dialog{border:0;padding:0;border-radius:20px;color:var(--ink);background:#fff;width:min(650px,calc(100vw - 32px));max-width:calc(100vw - 32px);max-height:calc(100dvh - 40px);overflow:auto;overscroll-behavior:contain;margin:auto;box-shadow:0 24px 85px #1a103a36}
+.social-signin-dialog::backdrop{background:rgba(29,23,43,.60);backdrop-filter:blur(3px)}
+.social-dialog-header{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#f8f5fc;border-bottom:1px solid var(--line);padding:17px 23px}
+.social-window-provider{display:flex;align-items:center;gap:12px;min-width:0}
+.social-window-provider img{width:24px;height:24px;object-fit:contain}
+.social-window-provider strong{display:block;line-height:1.35;font-size:16px}
+.social-window-provider small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.social-dialog-close{flex:none;display:grid;place-items:center;border:1px solid var(--line);background:white;color:var(--muted);width:37px;height:37px;border-radius:10px;font-size:25px;line-height:1}
+.social-dialog-close:hover{background:#eee8f8;color:var(--purple)}
+.social-dialog-body{max-width:540px;padding:29px 30px 24px;margin:auto}
+.social-dialog-body .auth-title{font-size:27px;margin-bottom:9px}
+.social-dialog-body .auth-sub{margin-bottom:24px}
+.social-dialog-footer{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;padding:13px 22px;border-top:1px solid var(--line);background:#faf8fd;color:var(--muted);font-size:13px;text-align:center}
+.social-dialog-footer strong{color:var(--purple)}
+.popup-account-list{display:flex;flex-direction:column;gap:11px;margin:8px 0 22px}
+.account-choice.popup-account{margin:0;padding:18px 16px;min-height:82px;border-radius:13px;box-shadow:0 2px 5px #23104505}
+.popup-account .account-text{flex:1;min-width:0}
+.popup-account .account-text small{overflow-wrap:anywhere}
+.avatar-0{background:#ede6fd;color:#5d2ca2}
+.avatar-1{background:#e5f3ef;color:#05745a}
+.avatar-2{background:#faeddf;color:#984900}
+.apple-demo-identity{display:flex;align-items:center;gap:13px;border:1px solid var(--line);border-radius:13px;background:#faf8fd;padding:16px;margin-bottom:18px}
+.apple-demo-identity small{display:block;color:var(--muted);font-size:13px}
+.apple-avatar{background:#ece9f1;color:#47385d}
+.compact-info{padding:13px 14px;font-size:14px;margin:14px 0 18px}
+.split-divider{display:flex;align-items:center;gap:12px;margin:15px 0;color:var(--muted);font-size:14px;text-align:center}
+.split-divider::before,.split-divider::after{content:"";height:1px;flex:1;background:var(--line)}
+.device-illustration{width:172px;min-height:220px;border:6px solid #2f2940;border-radius:25px;background:#f7f4fc;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 9px;margin:0 auto 22px;position:relative;box-shadow:0 8px 25px #21162b18;text-align:center}
+.device-notch{width:48px;height:8px;background:#2f2940;border-radius:0 0 6px 6px;position:absolute;top:0}
+.device-check{background:#e0f4e9;color:#007359;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;margin:7px 0 9px;font-weight:700}
+.device-illustration small{color:var(--muted);font-size:12px}
+.device-request{font-size:13px;background:white;border:1px solid var(--line);border-radius:8px;padding:10px;margin:15px 0 0;width:100%;overflow-wrap:anywhere}
+.device-request span{font-size:10px;color:var(--muted)}
+.social-dialog-body .provider-step{padding:18px;margin-top:0}
+.social-dialog-body .provider-actions .btn{min-height:48px}
+.social-dialog-body .social-primary{min-height:49px}
+.social-dialog-body .prototype-note{font-size:13px;margin-top:16px}
+@media(max-width:520px){.social-signin-dialog{width:calc(100vw - 20px);max-width:calc(100vw - 20px);max-height:calc(100dvh - 24px);border-radius:16px}.social-dialog-header{padding:14px 15px}.social-dialog-body{padding:24px 17px 18px}.social-dialog-body .auth-title{font-size:24px}.social-dialog-footer{padding:12px 14px}.account-choice.popup-account{padding:14px 12px;min-height:76px}.social-dialog-body .provider-step{padding:15px}}

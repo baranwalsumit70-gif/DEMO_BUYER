@@ -22,7 +22,7 @@ Then open `http://localhost:8000`. No packages, build step, credentials or exter
 
 - Login with email: use `aman@example.com`. Login with mobile: use `9876543210`.
 - Register with any valid-looking test email or 10-digit Indian mobile number. The OTP on all simulated channels is **123456**.
-- Google: select one of two sample accounts, review the demo data-sharing permission, then continue. Apple: select a sample Apple ID, then choose Share my email or Hide my email (simulated relay). These are Zedoit-owned dummy journeys, not actual provider sign-in pages, and no credentials are collected.
+- All three social buttons open a distinct Zedoit demo sign-in modal with a dimmed background, close control and Escape-key support. Google: select one of three sample accounts, review the demo data-sharing permission, then continue. Apple: continue with the read-only sample account or simulate trusted device approval, then choose Share my email or Hide my email (simulated relay). These are Zedoit-owned dummy journeys, not actual provider sign-in pages, and no credentials are collected.
 - WhatsApp: enter a test mobile number or use the demo number, preview the simulated verification message, then use the demo OTP automatically or enter it manually. No real WhatsApp message is sent.
 - OTP errors: enter fewer than six digits; enter `111111`; click **Simulate expired code**; then resend. Resending is available after 30 seconds (or immediately for an expired code).
 - Buyer registration: choose a preferred contact method (continue without OTP if already verified, verify only a new contact), edit personal details, optionally verify the second contact, search for a car, save preferences and questions, add more cars, review, and save.
